@@ -20,6 +20,43 @@ order: 4
 </div>
 {:/nomarkdown}
 
+## Professional Certificates
+
+{::nomarkdown}
+<div class="cert-grid">
+  {% for cert in certs.professional %}
+  <div class="cert-card">
+    <div class="cert-thumb">
+      <img src="{{ cert.image }}" alt="{{ cert.title }} certificate">
+    </div>
+    <div class="cert-body">
+      <div class="cert-meta-top">
+        <span class="cert-issuer-pill issuer-{{ cert.issuer_type }}">{{ cert.issuer }}</span>
+        <span class="cert-date">{{ cert.date }}</span>
+      </div>
+      <div class="cert-title">{{ cert.title }}</div>
+      {% if cert.badge %}
+      <span class="cert-subbadge">{{ cert.badge }}</span>
+      {% endif %}
+      <div class="cert-footer">
+        {% if cert.credential_id %}
+        <span class="cert-id">ID: {{ cert.credential_id }}</span>
+        {% endif %}
+        <div class="cert-actions">
+          {% if cert.verify_url %}
+          <a href="{{ cert.verify_url }}" target="_blank" rel="noopener noreferrer" class="cert-btn cert-btn-verify">Verify &#8599;</a>
+          {% endif %}
+          {% if cert.pdf %}
+          <a href="{{ cert.pdf }}" target="_blank" rel="noopener noreferrer" class="cert-btn">PDF</a>
+          {% endif %}
+        </div>
+      </div>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+{:/nomarkdown}
+
 ## TryHackMe Paths & Events
 
 {::nomarkdown}
@@ -53,54 +90,6 @@ order: 4
         </div>
       </div>
       {% endif %}
-    </div>
-  </div>
-  {% endfor %}
-</div>
-{:/nomarkdown}
-
-## Google Cybersecurity Courses
-
-{::nomarkdown}
-{% assign pct = certs.google_courses.completed | times: 100 | divided_by: certs.google_courses.total %}
-<div class="cert-track-progress">
-  <div class="cert-track-header">
-    <span class="cert-track-name">Google Cybersecurity Professional Certificate</span>
-    <span class="cert-track-count">{{ certs.google_courses.completed }} / {{ certs.google_courses.total }} Courses ({{ pct }}%)</span>
-  </div>
-  <div class="cert-progress-bar">
-    <div class="cert-progress-fill" style="width: {{ pct }}%;"></div>
-  </div>
-</div>
-
-<div class="cert-grid">
-  {% for cert in certs.google_courses.items %}
-  <div class="cert-card">
-    <div class="cert-thumb">
-      <img src="{{ cert.image }}" alt="{{ cert.title }} certificate">
-    </div>
-    <div class="cert-body">
-      <div class="cert-meta-top">
-        <span class="cert-issuer-pill issuer-{{ cert.issuer_type }}">{{ cert.issuer }}</span>
-        <span class="cert-date">{{ cert.date }}</span>
-      </div>
-      <div class="cert-title">{{ cert.title }}</div>
-      {% if cert.badge %}
-      <span class="cert-subbadge">{{ cert.badge }}</span>
-      {% endif %}
-      <div class="cert-footer">
-        {% if cert.credential_id %}
-        <span class="cert-id">ID: {{ cert.credential_id }}</span>
-        {% endif %}
-        <div class="cert-actions">
-          {% if cert.verify_url %}
-          <a href="{{ cert.verify_url }}" target="_blank" rel="noopener noreferrer" class="cert-btn cert-btn-verify">Verify &#8599;</a>
-          {% endif %}
-          {% if cert.pdf %}
-          <a href="{{ cert.pdf }}" target="_blank" rel="noopener noreferrer" class="cert-btn">PDF</a>
-          {% endif %}
-        </div>
-      </div>
     </div>
   </div>
   {% endfor %}
