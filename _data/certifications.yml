@@ -19,6 +19,15 @@ professional:
     verify_url: "https://coursera.org/verify/professional-cert/QRVRT31J2G8P"
     pdf: "/assets/certs/google-cybersecurity-professional-certificate.pdf"
     image: "/assets/img/certs/google-cybersecurity-professional-certificate.png"
+  - title: "ISO/IEC 27001:2022 Information Security Associate"
+    issuer: "SkillFront"
+    issuer_type: "skillfront"
+    badge: "ISMS & Compliance Standards"
+    date: "Dec 5, 2026"
+    credential_id: "24947722574222"
+    verify_url: "https://www.skillfront.com/Badges/24947722574222"
+    pdf: "/assets/certs/skillfront-iso-27001-associate.pdf"
+    image: "/assets/img/certs/skillfront-iso-27001-associate.png"
 
 tryhackme:
   - title: "TryHackMe: Downtime SOC & Threat Hunting CTF"
