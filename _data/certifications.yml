@@ -1,12 +1,9 @@
 roadmap:
-  - title: "TryHackMe: SOC Level 1 Path"
+  - title: "HTB CDSA"
     status: "In Progress"
     status_type: "active"
   - title: "CompTIA Security+ (SY0-701)"
     status: "Preparing"
-    status_type: "planned"
-  - title: "HTB CDSA"
-    status: "Planned"
     status_type: "planned"
 
 professional:
@@ -30,6 +27,15 @@ professional:
     image: "/assets/img/certs/skillfront-iso-27001-associate.png"
 
 tryhackme:
+  - title: "SOC Level 1 Learning Path"
+    issuer: "TryHackMe"
+    issuer_type: "thm"
+    badge: "Learning Path · 65h 29m"
+    date: "Dec 30, 2026"
+    credential_id: "THM-BWY9M3SSWR"
+    verify_url: "https://tryhackme.com/certificate/THM-BWY9M3SSWR"
+    image: "/assets/img/certs/thm-soc-level-1.png"
+    pdf: "/assets/certs/thm-soc-level-1.pdf"
   - title: "TryHackMe: Downtime SOC & Threat Hunting CTF"
     issuer: "TryHackMe"
     issuer_type: "thm"
